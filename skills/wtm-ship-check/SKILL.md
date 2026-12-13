@@ -46,7 +46,7 @@ Proof:    ✓ 3 of 4  (missing: ...)
 Explain:  ✓ 2 of 3  (review: ...)
 Verdict:  SHIP IT 🚀  |  ALMOST: fix 1 thing  |  NOT YET: 30 more minutes
 Fix list: 1–3 concrete steps, smallest first
-For your Sunday check-in: "Shipped: <link>. Reps: <count>. Stuck on: <one line>."
+For your Saturday check-in: "Shipped: <link>. Reps: <count>. Stuck on: <one line>."
 ```
 
 If it's a gate week (4, 8, 12, 16, 21), also run a 3-minute "explain it out loud" drill: she types her explanation as if speaking to the Track Lead, and you give one *keep* and one *fix*.
