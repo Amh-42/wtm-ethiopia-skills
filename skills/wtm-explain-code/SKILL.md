@@ -11,7 +11,7 @@ The roadmap, her week and what "done" means are in `references/roadmap.md`. Read
 
 ## 1. Know where she is
 
-Find her **track** (A, B or C) and **week** (1–21). Look in what she said, the repo's README or folder names, or ask once in one short line: "Which track and week are you on?" Remember the answer for the rest of the conversation.
+Find her **track** (A, B or C) and **week** (1–21). Look in her project's `AGENTS.md`, what she said, the README or folder names, or ask once in one short line: "Which track and week are you on?" Remember the answer for the rest of the conversation.
 
 Her week sets the level:
 - Use only ideas taught up to her week (see the roadmap table).

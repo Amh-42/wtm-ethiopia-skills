@@ -5,17 +5,19 @@
   },
   "metadata": {
     "description": "Learning skills for the WTM Ethiopia Talent Roadmap: understand every line the agent writes.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "wtm-learning",
-      "description": "Explain agent-written code at the student's track and week, and check she can explain it before she ships.",
+      "description": "Learn while the agent builds: you-drive pair mode, code walkthroughs at your week's level, ship checks and demo help.",
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/wtm-pair",
         "./skills/wtm-explain-code",
-        "./skills/wtm-ship-check"
+        "./skills/wtm-ship-check",
+        "./skills/wtm-show"
       ]
     }
   ]

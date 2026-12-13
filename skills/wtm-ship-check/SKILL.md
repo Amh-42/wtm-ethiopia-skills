@@ -11,7 +11,7 @@ Her track's weekly proof list and the gate rules are in `references/roadmap.md`.
 
 ## 1. Find her week
 
-Get her **track** and **week** from the conversation or the repo, or ask once: "Which track and week?"
+Get her **track** and **week** from her project's `AGENTS.md`, the conversation or the repo, or ask once: "Which track and week?"
 
 ## 2. Check the proof
 
