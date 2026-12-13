@@ -1,0 +1,22 @@
+{
+  "name": "wtm-ethiopia",
+  "owner": {
+    "name": "Women Techmakers Ethiopia"
+  },
+  "metadata": {
+    "description": "Learning skills for the WTM Ethiopia Talent Roadmap: understand every line the agent writes.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "wtm-learning",
+      "description": "Explain agent-written code at the student's track and week, and check she can explain it before she ships.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/wtm-explain-code",
+        "./skills/wtm-ship-check"
+      ]
+    }
+  ]
+}
