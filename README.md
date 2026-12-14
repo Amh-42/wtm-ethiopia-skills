@@ -29,7 +29,7 @@ AI writes code in seconds. **Understanding it is the skill.**
 These skills make your coding agent teach while it builds. You write the important lines. It explains the rest at your level. Before you ship, it checks you can explain everything. Then it helps you show your work.
 
 > [!NOTE]
-> Built for the **Women Techmakers Ethiopia Talent Roadmap 2027**: 3 tracks, 21 weeks, 10 hours a week. Anyone learning to code with an AI agent can use them.
+> Built for the **WTM Ethiopia × GDGoC BITS College Talent Roadmap 2027**: 3 tracks, 21 weeks, 10 hours a week. Anyone learning to code with an AI agent can use them.
 
 ## Install
 
@@ -141,7 +141,7 @@ templates/                        AGENTS.md + CLAUDE.md learning-mode starter
 
 ## Contributing
 
-Mentors and Track Leads: open an issue or pull request with a real student session that went wrong. Keep skills short, and remember every word is read by the model.
+Mentors: open an issue or pull request with a real student session that went wrong. Keep skills short, and remember every word is read by the model.
 
 ## License
 
